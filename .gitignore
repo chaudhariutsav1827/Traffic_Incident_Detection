@@ -1,0 +1,29 @@
+.venv/
+data/
+runs/
+results/*.png
+__pycache__/
+*.pt
+slides/node_modules/
+slides/package-lock.json
+
+# Not pushed: presentations, reading material, deck tooling
+*.pptx
+*.pdf
+*.docx
+Literature review/
+Research Papers/
+slides/
+
+.venv/
+node_modules/
+slides/
+data/raw/
+data/cctv_yolo/
+data/degraded_det/
+runs/
+__pycache__/
+.ipynb_checkpoints/
+*.pptx
+*.pdf
+*.pt
