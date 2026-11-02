@@ -1,0 +1,12 @@
+paper,table,level,model,dataset,recall,precision,f1,accuracy,map50,map50_95,speed,note,dataset_used_here
+Xu et al. 2025 (TAD),Table 4/7,image,ResNet50 classifier,TAD TrafficAccident-net,0.74,0.59,0.66,0.63,,,,"Same 32 test videos (1548 images, 1:1). Caffe, Adam lr 1e-3, batch 64, 200 epochs","TAD (classification, negative result)"
+Xu et al. 2025 (TAD),Table 4,image,ResNet50 classifier,TAD TrafficAccident-all,0.62,0.61,0.61,0.62,,,,Same test set,"TAD (classification, negative result)"
+Xu et al. 2025 (TAD),Table 7,image,YOLOv8m detector,TAD,0.52,0.98,0.68,0.76,,,,Image is positive if any box has conf >= 0.4,"TAD (classification, negative result)"
+Xu et al. 2025 (TAD),Table 8,video,ResNet50 classifier,TAD,0.81,0.62,0.7,0.66,,,,Video is positive if >= 60% of frames are positive,"TAD (classification, negative result)"
+Xu et al. 2025 (TAD),Table 8,video,YOLOv8m detector,TAD,0.57,1.0,0.73,0.78,,,,Video threshold 0.5,"TAD (classification, negative result)"
+Xu et al. 2025 (TAD),Table 8,video,VideoSwinTransformer,TAD,0.88,0.74,0.8,0.78,,,,Video classification,"TAD (classification, negative result)"
+Xu et al. 2025 (TAD),Table 5,video,SlowFast,TAD,0.94,0.65,0.77,0.72,,,,Video classification,"TAD (classification, negative result)"
+Xu et al. 2025 (TAD),Table 6,box,YOLOv8m detector,TAD TrafficAccident-all,,,,,0.385,0.252,147.5 FPS,"Needs box labels, which are not in the public release",not reproducible: boxes not public
+Li et al. 2025,abstract,box,YOLO11n (baseline),custom 594 images,0.769,0.9,,,0.837,0.597,,Derived: YOLO11-AMF minus stated gains,trend comparison only
+Ranjan et al. 2026,results table,box,YOLOv8n,custom 4200 frames,0.894,0.917,0.905,,0.921,,14.3 ms/frame,,trend comparison only
+Ranjan et al. 2026,results table,box,YOLO11n,custom 4200 frames,0.882,0.931,0.902,,0.915,,17.8 ms/frame,,trend comparison only
