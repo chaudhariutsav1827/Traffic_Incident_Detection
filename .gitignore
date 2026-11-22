@@ -27,3 +27,8 @@ __pycache__/
 *.pptx
 *.pdf
 *.pt
+
+# Local Phase II progress log (never pushed)
+PHASE2_LOG.md
+results/phase2/frames/
+*.log
